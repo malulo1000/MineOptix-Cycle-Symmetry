@@ -1,0 +1,27 @@
+{
+    "1_diagnostico_operativo": {
+        "flanco_ineficiente": "Derecho",
+        "flanco_optimo": "Izquierdo",
+        "retraso_por_ciclo_segundos": 1.79
+    },
+    "2_impacto_diario_recuperable": {
+        "tiempo_muerto_horas": 0.25,
+        "camiones_no_cargados": 6,
+        "toneladas_perdidas": 3800
+    },
+    "3_impacto_mensual_recuperable": {
+        "tiempo_muerto_horas": 7.5,
+        "camiones_no_cargados": 180,
+        "toneladas_perdidas": 114000
+    },
+    "4_configuracion_escenario": {
+        "pases_para_llenado": 6,
+        "ciclos_evaluados": 75
+    },
+    "5_respuestas_oficiales_reto": {
+        "Q1_Que_y_como_midieron": "Medimos la asimetria en tiempos de ciclo por flanco de carga. Filtramos el ruido mecanico de la señal del giroscopio (eje Z) del IMU y segmentamos algoritmicamente los giros a la izquierda y derecha para comparar promedios.",
+        "Q2_Que_dijeron_los_datos": "Revelaron una ineficiencia silenciosa: el flanco Derecho es 1.79s mas lento. Proyectado a un mes, esta micro-varianza cuesta 7.5 horas operativas y 114000 toneladas de mineral no movido.",
+        "Q3_Recomendacion_al_operador": "Implementar guias de terreno para estandarizar el aculatamiento (parqueo) de camiones en ambos flancos. Igualar la geometria del flanco ineficiente al optimo recuperara capacidad sin costo de capital (Cero CAPEX).",
+        "Q4_Proximos_pasos_con_6_horas_mas": "Desarrollar un pipeline de Edge AI (vision computacional) integrado a las camaras de la pala para medir el angulo de parqueo del camion entrante en tiempo real y alertar al operador si no esta en el radio optimo."
+    }
+}
